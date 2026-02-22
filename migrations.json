@@ -1,0 +1,10 @@
+{
+  "uri": "mongodb://kakatuahitam:developer@localhost:27017",
+  "database": "charmedScout",
+  "options": {
+    "useNewUrlParser": true,
+    "useUnifiedTopology": true
+  },
+  "migrationsDir": "migrations",
+  "migrationsCollection": "migrations_changelog"
+}

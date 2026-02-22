@@ -3,10 +3,17 @@
   "version": "1.0.50",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bun run --watch src/index.ts"
+    "dev": "bun run --watch src/index.ts",
+    "migrate": "bun mongo-migrate"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@elysiajs/cors": "^1.4.1",
+    "bcrypt-ts": "^8.0.0",
+    "dotenv": "^17.2.3",
+    "elysia": "latest",
+    "mongo-migrate-ts": "^2.0.0",
+    "mongoose": "^9.1.5",
+    "paseto-ts": "^2.0.5"
   },
   "devDependencies": {
     "bun-types": "latest"
