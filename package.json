@@ -13,6 +13,7 @@
     "elysia": "latest",
     "mongo-migrate-ts": "^2.0.0",
     "mongoose": "^9.1.5",
+    "papaparse": "^5.5.3",
     "paseto-ts": "^2.0.5"
   },
   "devDependencies": {
